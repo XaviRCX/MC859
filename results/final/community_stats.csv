@@ -1,0 +1,5 @@
+community_id,size,dominant_genre,dominant_count,purity,top_genres
+0,233,Drama,207,0.8884120171673819,"[('Drama', 207), ('Comedy', 22), ('Romance', 3), ('Crime', 1)]"
+1,230,Action,105,0.45652173913043476,"[('Action', 105), ('Drama', 59), ('Adventure', 30), ('Thriller', 14), ('Comedy', 11)]"
+2,125,Comedy,61,0.488,"[('Comedy', 61), ('Drama', 52), ('Adventure', 4), ('Romance', 2), ('Animation', 2)]"
+3,21,Drama,10,0.47619047619047616,"[('Drama', 10), ('Thriller', 6), ('Crime', 3), ('Comedy', 2)]"

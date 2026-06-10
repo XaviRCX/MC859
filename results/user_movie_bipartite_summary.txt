@@ -1,0 +1,6 @@
+Grafo: user_movie_bipartite.gexf
+Número de vértices: 6907
+Número de arestas: 48580
+Grau médio: 14.0669
+Número de componentes: 1
+Tamanho da maior componente: 6907

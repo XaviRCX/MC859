@@ -1,0 +1,35 @@
+{
+    "graph": {
+        "n_nodes": 609,
+        "n_edges": 4669,
+        "avg_degree": 15.333333333333334,
+        "min_degree": 10,
+        "max_degree": 37,
+        "density": 0.025219298245614034,
+        "n_components": 1,
+        "largest_component_size": 609,
+        "avg_clustering": 0.34385607249028827,
+        "transitivity": 0.3250281624809489,
+        "avg_shortest_path_largest_component": 3.6816124362630713,
+        "diameter_largest_component": 8
+    },
+    "communities": {
+        "n_communities": 4,
+        "modularity": 0.5003261463245647,
+        "largest_community_size": 233,
+        "mean_community_purity": 0.5772810581220732
+    },
+    "homophily": {
+        "observed_same_genre_edge_fraction": 0.7526236881559221,
+        "null_same_genre_edge_fraction_mean": 0.3488211608481473,
+        "null_same_genre_edge_fraction_std": 0.0079838202229626,
+        "same_genre_edge_fraction_z_score": 50.577607715462,
+        "same_genre_edge_fraction_empirical_p_value": 0.000999000999000999,
+        "observed_assortativity": 0.6014517495801812,
+        "null_assortativity_mean": -0.0022732052100801984,
+        "null_assortativity_std": 0.008313905169804826,
+        "assortativity_z_score": 72.6162907153335,
+        "assortativity_empirical_p_value": 0.000999000999000999,
+        "n_null_simulations": 1000
+    }
+}

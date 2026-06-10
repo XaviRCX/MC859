@@ -1,0 +1,6 @@
+Grafo: user_similarity_graph.gexf
+Número de vértices: 609
+Número de arestas: 4669
+Grau médio: 15.3333
+Número de componentes: 1
+Tamanho da maior componente: 609
